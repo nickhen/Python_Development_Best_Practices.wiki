@@ -1,11 +1,18 @@
-# Welcome to the Python Software Development Wiki!
-## A curated list of resources related to every aspect of Python coding
+# My Python Software Development Wiki
+## A curated list of Python resources.
 
 ## **Python History**
+[The obligatory Wikipedia resource.](https://en.wikipedia.org/wiki/Python_(programming_language))
+[The official Python organization website.](https://www.python.org/)
+
 ## **Python Philosophy**
+
 ## **Python Incarnations**
+
 ## **Python Installation**
+
 ## **Python Getting Started**
+
 
 ## **Python Beginners**
 ### _Examples_
