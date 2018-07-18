@@ -2,8 +2,8 @@
 ## A curated list of Python resources.
 
 ## **Python History**
-[The obligatory Wikipedia resource.](https://en.wikipedia.org/wiki/Python_(programming_language))
-[The official Python organization website.](https://www.python.org/)
+  - [The obligatory Wikipedia resource.](https://en.wikipedia.org/wiki/Python_(programming_language))
+  - [The official Python organization website.](https://www.python.org/)
 
 ## **Python Philosophy**
 
